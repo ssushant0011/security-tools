@@ -98,6 +98,6 @@
         </plugins>
     </build>
     <properties>
-        <org.springframework.version>2.2.6.RELEASE</org.springframework.version>
+        <org.springframework.version>2.5.12</org.springframework.version>
     </properties>
 </project>
