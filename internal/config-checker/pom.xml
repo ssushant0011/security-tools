@@ -131,10 +131,10 @@
         <org.slf4j.api.version>1.7.25</org.slf4j.api.version>
         <org.slf4j.log4j12.version>1.7.25</org.slf4j.log4j12.version>
         <com.eclipsesource.minimal.json.version>0.9.4</com.eclipsesource.minimal.json.version>
-        <xerces.impl.version>2.11.0</xerces.impl.version>
-        <commons.io.version>2.5</commons.io.version>
+        <xerces.impl.version>2.12.2</xerces.impl.version>
+        <commons.io.version>2.14.0</commons.io.version>
         <com.fasterxml.jackson.dataformat.yaml.version>2.3.0</com.fasterxml.jackson.dataformat.yaml.version>
-        <com.fasterxml.jackson.core.version>2.9.7</com.fasterxml.jackson.core.version>
+        <com.fasterxml.jackson.core.version>2.12.7.1</com.fasterxml.jackson.core.version>
         <com.beust.jcommander>1.72</com.beust.jcommander>
         <maven.compiler.plugin.verson>3.8.0</maven.compiler.plugin.verson>
         <maven.assembly.plugin.verson>3.1.1</maven.assembly.plugin.verson>
